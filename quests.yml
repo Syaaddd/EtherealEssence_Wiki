@@ -1,0 +1,187 @@
+# EtherealEssence Random Quest Definitions
+# ========================================
+# Quest Dikelompokkan berdasarkan Rank (Veil Tier)
+# Menyesuaikan dengan: EmberBrute, DarkSoulReaver, UndeadKnight, & LordArkanis
+
+quests-by-rank:
+
+  # =============================================================================
+  # RANK F: Novice Veil - Ember Brute Lv.1-3
+  # Fokus: Pengenalan area api dan combat dasar
+  # =============================================================================
+  F:
+    F_SLAY_EMBER_BRUTE_BASIC:
+      name: '&6Pembersihan Api: Ember Brute &a[Lv.1]'
+      description:
+        - '&7Makhluk api mulai mengganggu perbatasan.'
+        - '&7Basmi mereka untuk mengamankan wilayah.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'EmberBrute'
+        amount: 20
+      reward:
+        essence: 60
+        money: 150
+        items: [ ]
+
+    F_SLAY_EMBER_BRUTE_NOVICE:
+      name: '&6Tantangan Bara: Ember Brute &e[Lv.2]'
+      description:
+        - '&7Ember Brute tingkat dua lebih agresif.'
+        - '&7Hati-hati dengan percikan lava mereka.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'EmberBrute2'
+        amount: 15
+      reward:
+        essence: 80
+        money: 200
+        items: [ ]
+
+  # =============================================================================
+  # RANK E: Apprentice Veil - Dark Soul Reaver Lv.1-2
+  # Fokus: Menghadapi efek Wither dan kelincahan musuh
+  # =============================================================================
+  E:
+    E_SLAY_DARK_REAVER_INTRO:
+      name: '&8Jiwa Terkutuk: Dark Soul Reaver &a[Lv.1]'
+      description:
+        - '&7Wither Skeleton ini membawa kutukan kegelapan.'
+        - '&7Jangan biarkan mereka menyentuhmu.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'DarkSoulReaver'
+        amount: 15
+      reward:
+        essence: 120
+        money: 350
+        items: [ ]
+
+    E_SLAY_EMBER_BRUTE_MASTER:
+      name: '&6Dominasi Bara: Ember Brute &cLv.3'
+      description:
+        - '&7Hadapi Ember Brute terkuat di kelasnya.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'EmberBrute3'
+        amount: 20
+      reward:
+        essence: 150
+        money: 450
+        items: [ ]
+
+  # =============================================================================
+  # RANK D: Journeyman Veil - Dark Soul Reaver Lv.3 & Undead Knight Lv.1
+  # Fokus: Menghadapi musuh dengan armor berat
+  # =============================================================================
+  D:
+    D_SLAY_DARK_REAVER_EXPERT:
+      name: '&8Penyisir Jiwa: Dark Soul Reaver &cLv.3'
+      description:
+        - '&7Mereka menguasai Soul Particles yang membingungkan.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'DarkSoulReaver3'
+        amount: 15
+      reward:
+        essence: 250
+        money: 700
+        items: [ ]
+
+    D_SLAY_UNDEAD_KNIGHT_INTRO:
+      name: '&fKsatria Tak Mati: Undead Knight &a[Lv.1]'
+      description:
+        - '&7Zirah rantai mereka sulit ditembus.'
+        - '&7Gunakan strategi untuk menjatuhkan mereka.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'UndeadKnight'
+        amount: 10
+      reward:
+        essence: 300
+        money: 850
+        items: [ ]
+
+  # =============================================================================
+  # RANK C - B: Expert Veil - Undead Knight Lv.2-3
+  # Fokus: Combat intensitas tinggi (High Damage)
+  # =============================================================================
+  C:
+    C_SLAY_UNDEAD_KNIGHT_ELITE:
+      name: '&fBaja Hitam: Undead Knight &e[Lv.2]'
+      description:
+        - '&7Ksatria ini telah mengenakan zirah besi penuh.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'UndeadKnight2'
+        amount: 12
+      reward:
+        essence: 500
+        money: 1500
+        items: [ ]
+
+  B:
+    B_SLAY_UNDEAD_KNIGHT_MASTER:
+      name: '&fEksekutor Netherite: Undead Knight &cLv.3'
+      description:
+        - '&7Hati-hati! Mereka menggunakan pedang Netherite.'
+        - '&7Satu serangan bisa berakibat fatal.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'UndeadKnight3'
+        amount: 10
+      reward:
+        essence: 800
+        money: 2500
+        items: [ ]
+
+  # =============================================================================
+  # RANK A - S: Master & Boss Trials
+  # Fokus: Boss Lord Arkanis
+  # =============================================================================
+  A:
+    A_LORD_ARKANIS_SCOUT:
+      name: '&2Misi Pengintai: Lord Arkanis'
+      description:
+        - '&7Sang Raja Undead telah bangkit.'
+        - '&7Kalahkan Lord Arkanis untuk pertama kalinya.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'LordArkanis'
+        amount: 1
+      reward:
+        essence: 1000
+        money: 5000
+        items: [ ]
+
+  S:
+    S_LORD_ARKANIS_SLAYER:
+      name: '&2Penakluk Kegelapan: Lord Arkanis'
+      description:
+        - '&7Buktikan bahwa kemenanganmu sebelumnya bukan keberuntungan.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'LordArkanis'
+        amount: 3
+      reward:
+        essence: 3500
+        money: 15000
+        items: [ ]
+
+  # =============================================================================
+  # RANK SSS: Mythical Veil - Ultimate Gauntlet
+  # =============================================================================
+  SSS:
+    SSS_SUPREME_CLEANSING:
+      name: '&4Total Annihilation: The Great Purge'
+      description:
+        - '&7Bersihkan seluruh realm dari para petinggi undead.'
+        - '&7Kalahkan 5 Lord Arkanis dan 30 Undead Knight III.'
+      type: 'KILL_MOB'
+      objective:
+        mob-id: 'LordArkanis'
+        amount: 5
+      reward:
+        essence: 15000
+        money: 50000
+        items: [ ]

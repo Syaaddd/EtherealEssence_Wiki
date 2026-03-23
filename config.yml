@@ -1,0 +1,142 @@
+# EtherealEssence Configuration File (Version 1.0.0)
+# ================================================
+# Plugin ini memberikan sistem rank berbasis essence untuk pemain
+# Gunakan /svrpg config untuk mengubah pengaturan dengan cepat dalam game
+# Gunakan /svrpg reload untuk memuat ulang konfigurasi setelah perubahan
+
+# Versi konfigurasi (jangan diubah kecuali Anda tahu apa yang Anda lakukan)
+config-version: 1.0.0
+
+# Pengaturan bahasa
+language:
+  # Bahasa default yang digunakan
+  default: en # Opsi: en, id
+
+# Pengaturan Umum
+settings:
+  # Apakah item fisik Essence (Essence Shard) akan dijatuhkan, atau hanya poin virtual.
+  # VIRTUAL: Essence hanya ditampilkan sebagai poin
+  # ITEM: Essence akan dijatuhkan sebagai item fisik
+  essence-drop-type: VIRTUAL # Opsi: VIRTUAL, ITEM
+
+    # Prefix pesan di chat - gunakan & untuk warna (misal: &a untuk hijau, &c untuk merah)
+    # Catatan: Prefix sekarang dikelola dalam file bahasa di lang/*.yml
+
+  # Interval penyimpanan data pemain (dalam detik) - tidak disarankan kurang dari 60
+  save-interval: 300
+
+# Pengaturan Notifikasi
+notifications:
+  # Aktifkan prefix plugin untuk semua pesan (jika false, pesan akan dikirim tanpa prefix)
+  use-plugin-prefix: true
+
+  # Format warna global untuk pesan-pesan sistem
+  # Gunakan format & untuk kode warna Minecraft
+  global-color-scheme:
+    success: '&a' # Warna untuk pesan sukses
+    warning: '&e' # Warna untuk pesan peringatan
+    error: '&c' # Warna untuk pesan error
+    info: '&7' # Warna untuk pesan info
+    highlight: '&f' # Warna untuk highlight
+
+# Konfigurasi Database
+database:
+  # Jenis database yang digunakan: mysql atau sqlite
+  type: sqlite # Opsi: mysql, sqlite
+
+  # Konfigurasi MySQL (digunakan jika type: mysql)
+  mysql:
+    host: localhost
+    port: 3306
+    database: minecraft
+    username: root
+    password: password
+    # Parameter tambahan untuk koneksi MySQL
+    parameters: ?useSSL=false&allowPublicKeyRetrieval=true&autoReconnect=true&maxReconnects=10
+
+  # Konfigurasi SQLite (digunakan jika type: sqlite)
+  sqlite:
+    # Path file database SQLite (relatif terhadap folder plugin)
+    file: player_data.db
+
+  # Konfigurasi pool koneksi
+  pool:
+    # Jumlah koneksi minimum
+    minimum-idle: 5
+    # Jumlah koneksi maksimum
+    maximum-pool-size: 20
+    # Timeout dalam milidetik untuk mendapatkan koneksi dari pool
+    connection-timeout: 30000
+    # Waktu hidup maksimal koneksi dalam milidetik
+    max-lifetime: 1800000
+    # Interval idle maksimal dalam milidetik
+    idle-timeout: 600000
+
+
+# Integrasi dengan Plugin lain
+integration:
+  mythicmobs: true
+  proskillapi: false # Jika menggunakan ProSkillAPI untuk skill
+  rpg-items: false # Jika menggunakan RPG-Items untuk Equipment
+
+# Integrasi NPC (untuk Quest System)
+npc-integration:
+  # Menggunakan ZNPCPlus untuk NPC (Opsional)
+  znpcplus:
+    enabled: true
+    quest-giver-names:
+      - The Seeker
+      - Mystic Oracle
+
+# Mekanisme Essence Decay (Bagian IV.1)
+decay-system:
+  enabled: true
+  # Rank minimum yang terpengaruh Decay
+  minimum-rank: A
+  # Durasi tanpa kill sebelum Decay dimulai (dalam jam)
+  decay-delay-hours: 168 # 7 hari
+  # Jumlah Essence yang hilang per hari Decay
+  essence-loss-per-day: 500
+
+cleansing-altar-location:
+  world: spawn
+  x: 27.449670950933193
+  y: 116.0625
+  z: -66.46123847965491
+  # Jarak maksimum pemain dari Altar untuk menggunakan /svrpg cleanse
+  range: 5.0
+
+# Lokasi untuk mengambil quest (bisa berbeda dari altar cleansing)
+quest-location:
+  world: spawn
+  x: 29.460462283090916
+  y: 93.0625
+  z: -62.66321858725307
+  # Jarak maksimum pemain dari lokasi quest untuk menggunakan /svrpg quest get
+  range: 5.0
+
+
+# Pengaturan Quest
+quest-settings:
+  # Cooldown menerima Quest baru (dalam menit)
+  receive-cooldown-minutes: 30
+
+  # Pesan yang ditampilkan jika tidak ada quest yang tersedia (cooldown)
+  cooldown-message: '&cAnda harus menunggu %cooldown_time% lagi sebelum menerima Quest baru.'
+
+
+# Placeholder API Variables:
+#    - %ethereal_rank% - Current svrpg Tier display name
+#    - %ethereal_rank_id% - Current svrpg Tier ID
+#    - %ethereal_essence% - Current essence amount (with decimal support)
+#    - %ethereal_next_rank% - Next svrpg Tier name
+#    - %ethereal_next_rank_id% - Next svrpg Tier ID
+#    - %ethereal_essence_to_next% - Essence needed for next tier
+#    - %ethereal_rank_display% - Current svrpg Tier display name
+#    - %ethereal_essence_needed% - Essence needed for next rank
+#    - %ethereal_quest_status% - Current quest status (Active/None)
+#    - %ethereal_quest_name% - Name of current quest
+#    - %ethereal_quest_objective% - Quest objective progress
+#    - %ethereal_quest_target% - Quest target mob/item
+#    - %ethereal_cooldown% - Remaining quest cooldown time
+#    - %ethereal_quest_active% - Whether player has an active quest (true/false)

@@ -1,0 +1,76 @@
+# EtherealEssence Mob Essence Configuration
+# =========================================
+# File ini telah disesuaikan dengan mob baru: EmberBrute, DarkSoulReaver, UndeadKnight, dan Boss LordArkanis.
+
+mobs:
+  # ========================================
+  # EMBER BRUTE (ZOMBIE)
+  # ========================================
+  EmberBrute:
+    essence-amount: 1.5
+    rank-limit:
+      min: 'F'
+      max: 'SSS'
+
+  EmberBrute2:
+    essence-amount: 2.2
+    rank-limit:
+      min: 'F'
+      max: 'SSS'
+
+  EmberBrute3:
+    essence-amount: 3.0
+    rank-limit:
+      min: 'F'
+      max: 'SSS'
+
+  # ========================================
+  # DARK SOUL REAVER (WITHER_SKELETON)
+  # ========================================
+  DarkSoulReaver:
+    essence-amount: 2.0
+    rank-limit:
+      min: 'F'
+      max: 'SSS'
+
+  DarkSoulReaver2:
+    essence-amount: 3.5
+    rank-limit:
+      min: 'F'
+      max: 'SSS'
+
+  DarkSoulReaver3:
+    essence-amount: 5.0
+    rank-limit:
+      min: 'F'
+      max: 'SSS'
+
+  # ========================================
+  # UNDEAD KNIGHT (ZOMBIE - HIGH DAMAGE)
+  # ========================================
+  UndeadKnight:
+    essence-amount: 4.0
+    rank-limit:
+      min: 'F'
+      max: 'SSS'
+
+  UndeadKnight2:
+    essence-amount: 6.5
+    rank-limit:
+      min: 'F'
+      max: 'SSS'
+
+  UndeadKnight3:
+    essence-amount: 10.0
+    rank-limit:
+      min: 'F'
+      max: 'SSS'
+
+  # ========================================
+  # BOSS - LORD ARKANIS
+  # ========================================
+  LordArkanis:
+    essence-amount: 250.0
+    rank-limit:
+      min: 'F'
+      max: 'SSS'

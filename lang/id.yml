@@ -1,0 +1,107 @@
+# EtherealEssence Language File - Indonesian
+# File ini berisi semua pesan untuk plugin dalam Bahasa Indonesia
+# Gunakan & untuk kode warna (misalnya &a untuk hijau, &c untuk merah)
+
+# Prefix plugin
+prefix.plugin-prefix: '&8[&dEssence&8] &7'
+
+# Pesan Cleansing Altar
+no-player-data: '&4[X] &cRohmu tampak kabur dari jangkauan... Data tidak dapat ditemukan.'
+max-tier-reached: '&6[!] &eKau telah mencapai puncak kekuatan Veil. Tidak ada yang melampauimu!'
+not-enough-essence: '&c[!] &7Kau masih kekurangan &d%amount% &7Ethereal Essence untuk menembus Tier &f%tier%&7.'
+not-enough-materials: '&c[?] &7Kau memerlukan &e%amount%x %material% &7untuk melanjutkan Cleansing ke Tier &f%tier%&7.'
+cleansing-success: '&6[*] &eCleansing berhasil! &fKau kini menyatu dengan kekuatan &6Veil Tier %tier%&f!'
+new-tier-bonus: '&a[>] &aEnergi baru mengalir dalam tubuhmu... Bonus & dan kemampuan baru telah dibangkitkan!'
+not-at-altar: '&4[X] &cKamu harus berbicara dengan &5OwnerGuild &cdi /warp guild untuk memurnikan energi Veil.'
+
+# Perintah /svrpg
+command-unknown: '&8[*] &cPerintah tidak dikenal. Gunakan &e/svrpg &7untuk melihat daftar perintah yang tersedia.'
+no-permission: '&4[!] &cKau belum diizinkan menyentuh kekuatan Veil itu.'
+reload-success: '&a[!] &aKonfigurasi &2EtherealEssence &atelah diperbarui - energi mengalir lebih lancar.'
+setaltar-success: '&6[*] &eLokasi &5Cleansing Altar &etelah diselaraskan dengan koordinatmu saat ini.'
+setaltar-failed: '&c[?] &cGagal menstabilkan konfigurasi altar. Ritual terganggu.'
+invalid-page: '&c[X] &7Halaman tidak valid. Gunakan &e/svrpg leaderboard [halaman] &7untuk melihat daftar yang benar.'
+
+# Pesan Papan Peringkat
+leaderboard-empty: '&7[>] &7Belum ada jiwa yang berhasil menembus tirai Veil...'
+leaderboard-header: '&6[*] &e--- &6Papan Peringkat &5The Cleansed &6(Halaman %page%) &e---'
+leaderboard-footer: '&6[>] &eHalaman &6%page% &7dari &6%totalpages%'
+
+# Pesan Essence Decay
+essence-decay-warning: '&6[?] &eAura Ethereal-mu mulai melemah... Ketidakhadiran selama &6%days% &ehari lagi akan memicu &cEssence Decay&f!'
+essence-decay-occurred: '&4[!] &cKekuatanmu membusuk dalam bayangan... Essence-mu terkikis oleh waktu.'
+essence-decay-recovered: '&a[*] &aEnergi Ethereal kembali tenang... Keseimbanganmu telah pulih.'
+essence-decay-lost: '&4[!] &cEssence membusuk dan lenyap dalam kehampaan - &d%amount% EE &ctelah hilang!'
+essence-decay-instruction: '&7[>] &7Hadapi &5Corrupted Beings &7untuk memulihkan cahaya Ethereal-mu.'
+
+# Integrasi MythicMobs
+essence-gained-from-mob: '&f[*] &fKau menyerap &d%amount% &fEthereal Essence dari runtuhnya &e%mob%&f!'
+
+# Perintah Pemberian Quest
+player-not-found: '&cPemain %player% tidak ditemukan atau sedang offline.'
+
+# Pesan Sistem Quest
+current-quest-info: '&aQuest Saat Ini:'
+quest-progress: 'Tujuan: &e%current%&7/&e%target% &7%objective%'
+quest-completed: '&6Quest selesai! Ambil quest baru dari NPC Ryn'
+no-current-quest: '&eKamu tidak memiliki quest aktif saat ini. Ambil quest baru dari NPC Ryn'
+quest-new-assigned: '&aQuest baru telah diberikan!'
+quest-new-assigned-text: 'Kamu menerima quest baru: %quest_name%'
+quest-objective-text: 'Tujuan: %objective% (%progress%/%target%)'
+quest-assign-failed: '&cTidak dapat menetapkan quest. Rank Anda mungkin tidak memiliki quest yang tersedia.'
+quest-cooldown-message: '&cAnda harus menunggu %cooldown_time% lagi sebelum menerima Quest baru.'
+quest-active-warning: '&cKamu masih memiliki quest aktif. Selesaikan quest saat ini terlebih dahulu!'
+quest-progress-update: 'Quest Progress: %progress%/%target%'
+quest-completed-reward: 'Quest selesai! Kamu mendapatkan %reward% Ethereal Essence.'
+quest-money-reward: 'Kamu juga mendapatkan $%money_reward%.'
+quest-entering-cooldown: 'Kamu memasuki masa cooldown quest. Tunggu sebentar sebelum mengambil quest baru.'
+quest-new-assigned-text-2: 'Kamu menerima quest baru: {quest_name}'
+quest-objective-text-2: 'Tujuan: {objective} ({progress}/{target})'
+quest-location-required: '&cAmbil quest baru dari NPC Ryn'
+quest-world-required: '&cAnda harus berada di dunia yang sama dengan lokasi quest untuk menggunakan perintah ini!'
+quest-location-not-set: '&cLokasi quest belum diatur oleh admin.'
+quest-world-not-found: '&cDunia lokasi quest tidak ditemukan!'
+quest-within-range: '&cAnda harus berada dalam jarak &e%range% &cblok dari lokasi quest untuk menggunakan perintah ini!'
+quest-active-warning-2: '&cKamu masih memiliki quest aktif. Selesaikan quest saat ini terlebih dahulu!'
+quest-cooldown-message-2: '&cKamu harus menunggu %cooldown_time% lagi sebelum menerima Quest baru.'
+
+# Pesan Skip Quest
+skip-quest-item-name: '&6&lQuest Skip Token'
+skip-quest-item-lore: '&7Klik kanan untuk melewati\n&7quest aktifmu!\n&8&lHanya bisa digunakan\n&8&ljika memiliki quest aktif.'
+skip-quest-success: '&a[!] &eKamu telah melewati quest aktif! Quest baru dapat diambil dari NPC.'
+skip-quest-no-quest: '&c[!] &cKamu tidak memiliki quest aktif untuk dilewati!'
+skip-quest-cooldown: '&c[!] &cKamu masih dalam cooldown quest. Selesaikan atau tunggu cooldown selesai!'
+skip-quest-item-given: '&a[!] &eBerhasil memberikan &6Quest Skip Token &ekepada &6%player%&e.'
+skip-quest-item-received: '&a[!] &eKamu menerima &6Quest Skip Token&e! Klik kanan untuk melewati quest aktif.'
+skip-quest-no-token: '&c[!] &cKamu tidak memiliki Quest Skip Token!'
+
+# Pesan bantuan
+help-rank: 'Periksa Tier Veil saat ini'
+player-only-command: 'Hanya pemain yang dapat menggunakan perintah ini!'
+console-only-command: 'Perintah ini hanya bisa digunakan oleh konsol!'
+command-location-required: 'Perintah ini hanya bisa digunakan oleh pemain karena membutuhkan lokasi tertentu.'
+command-location-required-altar: 'Perintah ini hanya bisa digunakan oleh pemain karena membutuhkan lokasi altar.'
+help-check: 'Periksa jumlah Ethereal Essence'
+help-status: 'Periksa status Veil saat ini (termasuk quest)'
+help-quest: 'Tampilkan quest saat ini'
+help-quest-get: 'Ambil quest di lokasi tertentu'
+help-cleanse: 'Lakukan Veil Cleansing (Naik Rank)'
+help-leaderboard: 'Lihat pemain dengan Essence terbanyak'
+help-dungeon: 'Lihat daftar dungeon yang tersedia'
+help-skip-quest: 'Lewati quest aktif menggunakan Quest Skip Token'
+help-admin: 'Perintah administrasi (Gunakan /svrpg admin untuk melihat semua perintah admin)'
+help-config: 'Atur konfigurasi plugin (Admin)'
+help-reload: 'Muat ulang konfigurasi (Admin)'
+help-setaltar: 'Atur lokasi altar (Admin)'
+help-resetquest: 'Atur ulang quest player (Admin)'
+help-setrank: 'Atur rank player (Admin)'
+help-addessence: 'Tambah essence ke player (Admin)'
+help-setquestloc: 'Atur lokasi pengambilan quest (Admin)'
+help-setdungeonloc: 'Atur lokasi dungeon (Admin)'
+help-setdungeonrank: 'Atur rank requirement dungeon (Admin)'
+help-tpdungeon: 'Teleportasikan player ke dungeon (Admin)'
+help-deldungeon: 'Hapus dungeon yang telah diatur (Admin)'
+help-doubleessence: 'Berikan efek 2x essence ke player (Admin)'
+help-give-skip-quest: 'Berikan Quest Skip Token ke player (Admin)'
+console-available-commands: 'Perintah tersedia untuk konsol:'
+

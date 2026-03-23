@@ -1,0 +1,106 @@
+# EtherealEssence Rank Definitions (Veil Tiers)
+# =============================================
+# Disesuaikan dengan mob & quest (Zombie/Skeleton/Spider Lv.1–5)
+# Essence dan material cost disetel ulang untuk keseimbangan & progression
+#
+# Gunakan /svrpg reload setelah perubahan
+
+ranks:
+  F:
+    display-name: '&7&l[&8F&7&l]'
+    essence-required-to-next: 400
+    material-cost:
+      material: IRON_INGOT
+      amount: 16
+    rewards:
+      commands-on-rankup:
+        - 'mmocore admin attribute-points give %player% 5'
+        - 'svrpg admin give-skip-quest %player% 5'
+
+  E:
+    display-name: '&a&l[&2E&a&l]'
+    essence-required-to-next: 1000
+    material-cost:
+      material: GOLD_INGOT
+      amount: 24
+    rewards:
+      commands-on-rankup:
+        - 'mmocore admin attribute-points give %player% 6'
+        - 'svrpg admin give-skip-quest %player% 6'
+
+  D:
+    display-name: '&b&l[&3D&b&l]'
+    essence-required-to-next: 2500
+    material-cost:
+      material: DIAMOND
+      amount: 18
+    rewards:
+      commands-on-rankup:
+        - 'mmocore admin attribute-points give %player% 7'
+        - 'svrpg admin give-skip-quest %player% 7'
+
+  C:
+    display-name: '&9&l[&1C&9&l]'
+    essence-required-to-next: 5500
+    material-cost:
+      material: EMERALD
+      amount: 32
+    rewards:
+      commands-on-rankup:
+        - 'mmocore admin attribute-points give %player% 8'
+        - 'svrpg admin give-skip-quest %player% 8'
+
+  B:
+    display-name: '&e&l[&6B&e&l]'
+    essence-required-to-next: 11000
+    material-cost:
+      material: NETHERITE_INGOT
+      amount: 20
+    rewards:
+      commands-on-rankup:
+        - 'mmocore admin attribute-points give %player% 10'
+        - 'svrpg admin give-skip-quest %player% 10'
+
+  A:
+    display-name: '&6&l[&eA&6&l]'
+    essence-required-to-next: 22000
+    material-cost:
+      material: NETHERITE_INGOT
+      amount: 36
+    rewards:
+      commands-on-rankup:
+        - 'mmocore admin attribute-points give %player% 12'
+        - 'svrpg admin give-skip-quest %player% 12'
+
+  S:
+    display-name: '&c&l[&4S&c&l]'
+    essence-required-to-next: 42000
+    material-cost:
+      material: NETHER_STAR
+      amount: 8
+    rewards:
+      commands-on-rankup:
+        - 'mmocore admin attribute-points give %player% 15'
+        - 'svrpg admin give-skip-quest %player% 13'
+
+  SS:
+    display-name: '&5&l[&dSS&5&l]'
+    essence-required-to-next: 72000
+    material-cost:
+      material: NETHER_STAR
+      amount: 16
+    rewards:
+      commands-on-rankup:
+        - 'mmocore admin attribute-points give %player% 18'
+        - 'svrpg admin give-skip-quest %player% 18'
+
+  SSS:
+    display-name: '&4&l[&cSSS&4&l]'
+    essence-required-to-next: 120000
+    material-cost:
+      material: NETHER_STAR
+      amount: 28
+    rewards:
+      commands-on-rankup:
+        - 'mmocore admin attribute-points give %player% 20'
+        - 'svrpg admin give-skip-quest %player% 20'
